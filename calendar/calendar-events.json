@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:44:50.012Z",
+  "updatedAt": "2026-12-30T21:15:17.679Z",
   "events": [
     {
       "title": "FBI Range Day (Range 3)",
@@ -9,13 +9,6 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
-      "start": "2026-12-29T00:00:00",
-      "end": "2026-12-30T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
       "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2026-12-29T00:00:00",
       "end": "2026-12-30T00:00:00",
@@ -23,11 +16,11 @@
       "location": "Hall County Range"
     },
     {
-      "title": "Probation Taser 7 Recert",
-      "start": "2026-12-29T14:00:00.000Z",
-      "end": "2026-12-29T15:00:00.000Z",
-      "allDay": false,
-      "location": ""
+      "title": "FBI Firearms Instructor Course (Range 3)",
+      "start": "2026-12-29T00:00:00",
+      "end": "2026-12-30T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
     },
     {
       "title": "FBI Range Day (Range 3)",
@@ -37,14 +30,14 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-01-01T00:00:00",
       "end": "2027-01-02T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-01-01T00:00:00",
       "end": "2027-01-02T00:00:00",
       "allDay": true,
@@ -54,6 +47,13 @@
       "title": "Gainesville City Schools (Range 1/Tirehouse)",
       "start": "2027-01-04T00:00:00",
       "end": "2027-01-05T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "SWAT Training (Range 2/270) 8hr",
+      "start": "2027-01-05T00:00:00",
+      "end": "2027-01-06T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -72,21 +72,14 @@
       "location": ""
     },
     {
-      "title": "SWAT Training (Range 2/270) 8hr",
-      "start": "2027-01-05T00:00:00",
-      "end": "2027-01-06T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-01-05T00:00:00",
       "end": "2027-01-06T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-01-05T00:00:00",
       "end": "2027-01-06T00:00:00",
       "allDay": true,
@@ -121,7 +114,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-01-08T00:00:00",
+      "end": "2027-01-09T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-01-08T00:00:00",
+      "end": "2027-01-09T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-01-08T00:00:00",
       "end": "2027-01-09T00:00:00",
       "allDay": true,
@@ -133,20 +140,6 @@
       "end": "2027-01-09T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-01-08T00:00:00",
-      "end": "2027-01-09T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-01-08T00:00:00",
-      "end": "2027-01-09T00:00:00",
-      "allDay": true,
-      "location": ""
     },
     {
       "title": "Army National Guard",
@@ -170,14 +163,14 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-01-12T00:00:00",
       "end": "2027-01-13T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-01-12T00:00:00",
       "end": "2027-01-13T00:00:00",
       "allDay": true,
@@ -198,20 +191,6 @@
       "location": ""
     },
     {
-      "title": "FBI Range Day (Range 3)",
-      "start": "2027-01-15T00:00:00",
-      "end": "2027-01-16T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Range",
-      "start": "2027-01-15T00:00:00",
-      "end": "2027-01-16T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
       "title": "New Hire DT- OC Spray",
       "start": "2027-01-15T00:00:00",
       "end": "2027-01-16T00:00:00",
@@ -219,7 +198,7 @@
       "location": ""
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Range Day (Range 3)",
       "start": "2027-01-15T00:00:00",
       "end": "2027-01-16T00:00:00",
       "allDay": true,
@@ -240,9 +219,30 @@
       "location": "Hall County Range"
     },
     {
+      "title": "Open Range",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-16T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
       "title": "Open Mat",
       "start": "2027-01-15T00:00:00",
       "end": "2027-01-16T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "FBI Firearms Instructor Course (Range 3)",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-16T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
+      "title": "RDS Transition (Classroom 1/Range 1)",
+      "start": "2027-01-19T00:00:00",
+      "end": "2027-01-21T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -261,21 +261,14 @@
       "location": ""
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-01-19T00:00:00",
       "end": "2027-01-20T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "RDS Transition (Classroom 1/Range 1)",
-      "start": "2027-01-19T00:00:00",
-      "end": "2027-01-21T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-01-19T00:00:00",
       "end": "2027-01-20T00:00:00",
       "allDay": true,
@@ -310,7 +303,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-01-22T00:00:00",
+      "end": "2027-01-23T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-01-22T00:00:00",
+      "end": "2027-01-23T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-01-22T00:00:00",
       "end": "2027-01-23T00:00:00",
       "allDay": true,
@@ -324,23 +331,16 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-01-22T00:00:00",
-      "end": "2027-01-23T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-01-22T00:00:00",
-      "end": "2027-01-23T00:00:00",
+      "title": "Low Light Handgun Operation (Classroom 1/Range 1)",
+      "start": "2027-01-25T00:00:00",
+      "end": "2027-01-26T00:00:00",
       "allDay": true,
       "location": ""
     },
     {
-      "title": "Low Light Handgun Operation (Classroom 1/Range 1)",
-      "start": "2027-01-25T00:00:00",
-      "end": "2027-01-26T00:00:00",
+      "title": "Julie- Jackson Co Academy",
+      "start": "2027-01-26T00:00:00",
+      "end": "2027-01-27T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -352,6 +352,13 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-01-26T00:00:00",
+      "end": "2027-01-27T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Low Light Handgun Operation (Classroom 1/Range 1)",
       "start": "2027-01-26T00:00:00",
       "end": "2027-01-27T00:00:00",
@@ -360,20 +367,6 @@
     },
     {
       "title": "FBI Firearms Instructor Course (Range 3)",
-      "start": "2027-01-26T00:00:00",
-      "end": "2027-01-27T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Julie- Jackson Co Academy",
-      "start": "2027-01-26T00:00:00",
-      "end": "2027-01-27T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-01-26T00:00:00",
       "end": "2027-01-27T00:00:00",
       "allDay": true,
@@ -394,7 +387,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-01-29T00:00:00",
+      "end": "2027-01-30T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-01-29T00:00:00",
+      "end": "2027-01-30T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-01-29T00:00:00",
       "end": "2027-01-30T00:00:00",
       "allDay": true,
@@ -408,23 +415,16 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-01-29T00:00:00",
-      "end": "2027-01-30T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-01-29T00:00:00",
-      "end": "2027-01-30T00:00:00",
+      "title": "Low Light Qual (Range 1, Tirehouse)",
+      "start": "2027-02-01T00:00:00",
+      "end": "2027-02-05T00:00:00",
       "allDay": true,
       "location": ""
     },
     {
-      "title": "Low Light Qual (Range 1, Tirehouse)",
-      "start": "2027-02-01T00:00:00",
-      "end": "2027-02-05T00:00:00",
+      "title": "SWAT Training (range 1/Tirehouse) 8hr",
+      "start": "2027-02-02T00:00:00",
+      "end": "2027-02-03T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -436,13 +436,6 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
-      "start": "2027-02-02T00:00:00",
-      "end": "2027-02-03T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
       "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-02-02T00:00:00",
       "end": "2027-02-03T00:00:00",
@@ -450,11 +443,11 @@
       "location": "Hall County Range"
     },
     {
-      "title": "SWAT Training (range 1/Tirehouse) 8hr",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-02-02T00:00:00",
       "end": "2027-02-03T00:00:00",
       "allDay": true,
-      "location": ""
+      "location": "Hall County Range"
     },
     {
       "title": "Glock Skills Workshop (Range 1)",
@@ -485,7 +478,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-02-05T00:00:00",
+      "end": "2027-02-06T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-02-05T00:00:00",
+      "end": "2027-02-06T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-02-05T00:00:00",
       "end": "2027-02-06T00:00:00",
       "allDay": true,
@@ -499,23 +506,16 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-02-05T00:00:00",
-      "end": "2027-02-06T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-02-05T00:00:00",
-      "end": "2027-02-06T00:00:00",
+      "title": "Low Light Qual (Range 1, Tirehouse)",
+      "start": "2027-02-08T00:00:00",
+      "end": "2027-02-12T00:00:00",
       "allDay": true,
       "location": ""
     },
     {
-      "title": "Low Light Qual (Range 1, Tirehouse)",
-      "start": "2027-02-08T00:00:00",
-      "end": "2027-02-12T00:00:00",
+      "title": "Building Clearing (Tire House)",
+      "start": "2027-02-09T00:00:00",
+      "end": "2027-02-10T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -527,21 +527,14 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-02-09T00:00:00",
       "end": "2027-02-10T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "Building Clearing (Tire House)",
-      "start": "2027-02-09T00:00:00",
-      "end": "2027-02-10T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-02-09T00:00:00",
       "end": "2027-02-10T00:00:00",
       "allDay": true,
@@ -562,7 +555,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-02-12T00:00:00",
+      "end": "2027-02-13T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-02-12T00:00:00",
+      "end": "2027-02-13T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-02-12T00:00:00",
       "end": "2027-02-13T00:00:00",
       "allDay": true,
@@ -574,20 +581,6 @@
       "end": "2027-02-13T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-02-12T00:00:00",
-      "end": "2027-02-13T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-02-12T00:00:00",
-      "end": "2027-02-13T00:00:00",
-      "allDay": true,
-      "location": ""
     },
     {
       "title": "SRO Taser/CPR",
@@ -604,13 +597,6 @@
       "location": ""
     },
     {
-      "title": "FBI Range Day (Range 3)",
-      "start": "2027-02-16T00:00:00",
-      "end": "2027-02-17T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
       "title": "GA DNR (Classroom 2/Range 2)",
       "start": "2027-02-16T00:00:00",
       "end": "2027-02-17T00:00:00",
@@ -618,7 +604,14 @@
       "location": ""
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Range Day (Range 3)",
+      "start": "2027-02-16T00:00:00",
+      "end": "2027-02-17T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-02-16T00:00:00",
       "end": "2027-02-17T00:00:00",
       "allDay": true,
@@ -632,7 +625,7 @@
       "location": ""
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-02-16T00:00:00",
       "end": "2027-02-17T00:00:00",
       "allDay": true,
@@ -667,7 +660,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-02-19T00:00:00",
+      "end": "2027-02-20T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-02-19T00:00:00",
+      "end": "2027-02-20T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-02-19T00:00:00",
       "end": "2027-02-20T00:00:00",
       "allDay": true,
@@ -681,16 +688,9 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-02-19T00:00:00",
-      "end": "2027-02-20T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-02-19T00:00:00",
-      "end": "2027-02-20T00:00:00",
+      "title": "Jackson County EVOC- Webb",
+      "start": "2027-02-22T00:00:00",
+      "end": "2027-02-27T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -698,13 +698,6 @@
       "title": "Low Light Qual (Range 1, Tirehouse)",
       "start": "2027-02-22T00:00:00",
       "end": "2027-02-26T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
-      "title": "Jackson County EVOC- Webb",
-      "start": "2027-02-22T00:00:00",
-      "end": "2027-02-27T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -723,14 +716,14 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-02-23T00:00:00",
       "end": "2027-02-24T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-02-23T00:00:00",
       "end": "2027-02-24T00:00:00",
       "allDay": true,
@@ -751,7 +744,21 @@
       "location": "Hall County Range"
     },
     {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "start": "2027-02-26T00:00:00",
+      "end": "2027-02-27T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
       "title": "Open Range",
+      "start": "2027-02-26T00:00:00",
+      "end": "2027-02-27T00:00:00",
+      "allDay": true,
+      "location": ""
+    },
+    {
+      "title": "Open Mat",
       "start": "2027-02-26T00:00:00",
       "end": "2027-02-27T00:00:00",
       "allDay": true,
@@ -765,23 +772,16 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
-      "start": "2027-02-26T00:00:00",
-      "end": "2027-02-27T00:00:00",
-      "allDay": true,
-      "location": "Hall County Range"
-    },
-    {
-      "title": "Open Mat",
-      "start": "2027-02-26T00:00:00",
-      "end": "2027-02-27T00:00:00",
+      "title": "Low Light Qual (Range 1, Tirehouse)",
+      "start": "2027-03-01T00:00:00",
+      "end": "2027-03-05T00:00:00",
       "allDay": true,
       "location": ""
     },
     {
-      "title": "Low Light Qual (Range 1, Tirehouse)",
-      "start": "2027-03-01T00:00:00",
-      "end": "2027-03-05T00:00:00",
+      "title": "SWAT Training 8hr (Range 1/SH)",
+      "start": "2027-03-02T00:00:00",
+      "end": "2027-03-03T00:00:00",
       "allDay": true,
       "location": ""
     },
@@ -793,21 +793,14 @@
       "location": "Hall County Range"
     },
     {
-      "title": "FBI Firearms Instructor Course (Range 3)",
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-03-02T00:00:00",
       "end": "2027-03-03T00:00:00",
       "allDay": true,
       "location": "Hall County Range"
     },
     {
-      "title": "SWAT Training 8hr (Range 1/SH)",
-      "start": "2027-03-02T00:00:00",
-      "end": "2027-03-03T00:00:00",
-      "allDay": true,
-      "location": ""
-    },
-    {
-      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
+      "title": "FBI Firearms Instructor Course (Range 3)",
       "start": "2027-03-02T00:00:00",
       "end": "2027-03-03T00:00:00",
       "allDay": true,
@@ -836,6 +829,13 @@
     },
     {
       "title": "FBI Range Day (Range 3)",
+      "start": "2027-03-05T00:00:00",
+      "end": "2027-03-06T00:00:00",
+      "allDay": true,
+      "location": "Hall County Range"
+    },
+    {
+      "title": "FBI Firearms Instructor Course (Range 3) & classroom 2",
       "start": "2027-03-05T00:00:00",
       "end": "2027-03-06T00:00:00",
       "allDay": true,
